@@ -6,4 +6,8 @@ describe("Project results", () => {
     const project = caseStudies.find((item) => item.name === "Dar Attar");
     expect(project?.conversionResult).toEqual({ before: 1.7, after: 4 });
   });
+  it("uses HeoMed's confirmed sales multiplier of 3", () => {
+    const project = caseStudies.find((item) => item.name === "HeoMed");
+    expect(project?.salesResult?.multiplier).toBe(3);
+  });
 });

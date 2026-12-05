@@ -59,9 +59,10 @@ export const caseStudies = [
     name: "Dar Attar",
     url: "https://darattar.com/",
     image: darAttarImage.url,
-    summary: "A fragrance storefront with discovery sets, scent collections and a streamlined path from product discovery to purchase.",
+    summary: "A fragrance storefront built around discovery and a clearer path to purchase.",
     focusLabel: "Conversion rate",
     conversionResult: { before: 1.7, after: 4 },
+    salesResult: null,
     conversionFocus: [
       { title: "Product discovery", text: "Discovery sets and scent collections help shoppers explore the range." },
       { title: "Path to purchase", text: "A storefront centred on moving from fragrance discovery to purchase." },
@@ -71,9 +72,10 @@ export const caseStudies = [
     name: "HeoMed",
     url: "https://heomed.com/",
     image: heoMedImage.url,
-    summary: "Media buying for a medical-supplies brand, alongside a bilingual website for healthcare providers.",
+    summary: "Media buying and a bilingual website for a medical-supplies brand.",
     focusLabel: "Media buying",
     conversionResult: null,
+    salesResult: { multiplier: 3, label: "Sales growth" },
     conversionFocus: [
       { title: "Paid media", text: "Media buying focused on the brand's medical-supplies offering." },
       { title: "Destination", text: "A bilingual website presenting certified equipment and technical support." },

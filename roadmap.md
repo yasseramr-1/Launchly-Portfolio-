@@ -1,6 +1,8 @@
 # Launch readiness
 
 ## Selected projects update
+- [x] Reduce Selected projects spacing, screenshot size, and text length.
+- [x] Add HeoMed's confirmed actual 3× sales highlight and verify it on desktop and mobile.
 - [x] Remove service tags and soften project presentation while preserving live links.
 - [x] Add conversion-focus details based on the existing project descriptions.
 - [x] Show Dar Attar's supplied 1.7% → 4% conversion rate and highlight media buying for HeoMed.

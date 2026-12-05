@@ -111,12 +111,14 @@ function Index() {
         </section>
 
         {/* Work */}
-        <section id="work" className="scroll-mt-28 py-24">
-          <SectionHeading eyebrow="Work" title="Selected projects" intro={workSection.intro} />
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+        <section id="work" className="scroll-mt-28 py-12">
+          <div className="[&_h2]:mt-3 [&_h2]:text-3xl">
+            <SectionHeading eyebrow="Work" title="Selected projects" />
+          </div>
+          <div className="mx-auto mt-6 grid max-w-5xl gap-6 md:grid-cols-2">
             {caseStudies.map((c) => (
-              <article key={c.name} className="reveal flex flex-col border-t border-border pt-5">
-                <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="group relative block aspect-video overflow-hidden rounded-lg bg-secondary focus-visible:outline-2 focus-visible:outline-ring">
+              <article key={c.name} className="reveal flex flex-col border-t border-border pt-3">
+                <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="group relative block aspect-[2/1] overflow-hidden rounded-lg bg-secondary focus-visible:outline-2 focus-visible:outline-ring">
                   <img
                     src={c.image}
                     alt={`${c.name} website homepage`}
@@ -124,35 +126,31 @@ function Index() {
                     className="absolute inset-0 h-full w-full object-cover object-top transition duration-700 motion-safe:group-hover:scale-[1.02]"
                   />
                 </a>
-                <div className="flex flex-1 flex-col pt-5">
-                  <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
-                  <div className="mt-6 border-t border-border pt-4">
+                <div className="flex flex-1 flex-col pt-3">
+                  <h3 className="font-display text-xl font-semibold">{c.name}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
+                  <div className="mt-3 border-t border-border pt-3">
                     <p className="text-xs font-semibold uppercase text-muted-foreground">{c.focusLabel}</p>
                     {c.conversionResult ? (
-                      <dl className="mt-4 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+                      <dl className="mt-2 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
                         <div>
                           <dt className="text-xs text-muted-foreground">{workSection.beforeLabel}</dt>
-                          <dd className="mt-1 font-display text-4xl font-semibold text-muted-foreground">{c.conversionResult.before}%</dd>
+                          <dd className="mt-1 font-display text-3xl font-semibold text-muted-foreground">{c.conversionResult.before}%</dd>
                         </div>
                         <span aria-hidden className="text-xl text-muted-foreground">→</span>
                         <div>
                           <dt className="text-xs text-muted-foreground">{workSection.afterLabel}</dt>
-                          <dd className="mt-1 font-display text-4xl font-bold">{c.conversionResult.after}%</dd>
+                          <dd className="mt-1 font-display text-3xl font-bold">{c.conversionResult.after}%</dd>
                         </div>
                       </dl>
-                    ) : (
-                    <dl className="mt-3 grid gap-4 sm:grid-cols-2">
-                      {c.conversionFocus.map((focus) => (
-                        <div key={focus.title}>
-                          <dt className="text-sm font-semibold">{focus.title}</dt>
-                          <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{focus.text}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                    )}
+                    ) : c.salesResult ? (
+                      <dl className="mt-2">
+                        <dt className="text-xs text-muted-foreground">{c.salesResult.label}</dt>
+                        <dd className="mt-1 font-display text-3xl font-bold">{c.salesResult.multiplier}×</dd>
+                      </dl>
+                    ) : null}
                   </div>
-                  <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold underline decoration-border underline-offset-4 transition hover:decoration-foreground">
+                  <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="mt-3 inline-flex items-center gap-2 self-start text-sm font-semibold underline decoration-border underline-offset-4 transition hover:decoration-foreground">
                     {workSection.linkLabel} <ArrowUpRight className="h-4 w-4" />
                   </a>
                 </div>
