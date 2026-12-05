@@ -1,0 +1,4 @@
+[{"capability":"code","source":"TanStack Start portfolio","outcome":"migrate","status":"verified","next_action":"none"},
+{"capability":"schema/records/auth","source":"none detected","outcome":"not applicable","status":"verified","next_action":"none"},
+{"capability":"contact","source":"mailto links","outcome":"preserve","status":"verified","next_action":"none"},
+{"capability":"images","source":"asset pointers","outcome":"migrate","status":"verified","next_action":"none"}]
