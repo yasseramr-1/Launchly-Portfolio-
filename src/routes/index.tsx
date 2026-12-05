@@ -5,7 +5,7 @@ import { ServiceSwitcher } from "@/components/launchly/ServiceSwitcher";
 import { ClientLogos } from "@/components/launchly/ClientLogos";
 import { SectionHeading } from "@/components/launchly/Section";
 import {
-  CONTACT_EMAIL, navLinks, capabilities, caseStudies, steps, faqs,
+  CONTACT_EMAIL, navLinks, capabilities, caseStudies, workSection, steps, faqs,
 } from "@/components/launchly/data";
 
 const TITLE = "Launchly — Shopify Development & Media Buying Agency";
@@ -112,36 +112,37 @@ function Index() {
 
         {/* Work */}
         <section id="work" className="scroll-mt-28 py-24">
-          <SectionHeading eyebrow="Work" title="Selected projects" intro="Live digital experiences across e-commerce and healthcare. Visit each site to explore the finished work." />
+          <SectionHeading eyebrow="Work" title="Selected projects" intro={workSection.intro} />
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {caseStudies.map((c) => (
-              <a
-                key={c.name}
-                href={c.url}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`Visit the ${c.name} website (opens in a new tab)`}
-                className="reveal group flex flex-col rounded-3xl bg-card p-3 ring-1 ring-border transition hover:-translate-y-1 hover:shadow-xl"
-              >
-                <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-secondary">
+              <article key={c.name} className="reveal flex flex-col border-t border-border pt-5">
+                <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="group relative block aspect-video overflow-hidden rounded-lg bg-secondary focus-visible:outline-2 focus-visible:outline-ring">
                   <img
                     src={c.image}
                     alt={`${c.name} website homepage`}
                     loading="lazy"
-                    className="absolute inset-0 h-full w-full object-cover object-top transition duration-700 group-hover:scale-[1.03]"
+                    className="absolute inset-0 h-full w-full object-cover object-top transition duration-700 motion-safe:group-hover:scale-[1.02]"
                   />
-                  <div className="absolute inset-x-4 bottom-4 flex flex-wrap gap-2">
-                    {c.services.map((service) => <span key={service} className="rounded-full bg-card/95 px-3 py-1 text-xs font-medium shadow-sm">{service}</span>)}
-                  </div>
-                </div>
-                <div className="flex flex-1 flex-col p-4 sm:p-5">
+                </a>
+                <div className="flex flex-1 flex-col pt-5">
                   <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
-                  <span className="mt-6 flex items-center justify-between border-t border-border pt-4 text-sm font-semibold">
-                    Visit live site <ArrowUpRight className="h-5 w-5 transition group-hover:rotate-45" />
-                  </span>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
+                  <div className="mt-6 border-t border-border pt-4">
+                    <p className="text-xs font-semibold uppercase text-muted-foreground">{workSection.focusLabel}</p>
+                    <dl className="mt-3 grid gap-4 sm:grid-cols-2">
+                      {c.conversionFocus.map((focus) => (
+                        <div key={focus.title}>
+                          <dt className="text-sm font-semibold">{focus.title}</dt>
+                          <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{focus.text}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </div>
+                  <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold underline decoration-border underline-offset-4 transition hover:decoration-foreground">
+                    {workSection.linkLabel} <ArrowUpRight className="h-4 w-4" />
+                  </a>
                 </div>
-              </a>
+              </article>
             ))}
           </div>
         </section>

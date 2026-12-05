@@ -47,20 +47,32 @@ export const capabilities = [
   "Conversion tracking", "CRO", "Shopify Functions", "Creative testing", "Core Web Vitals", "Analytics",
 ];
 
+export const workSection = {
+  intro: "Selected storefronts and websites, with a closer look at the customer journey.",
+  focusLabel: "Conversion focus",
+  linkLabel: "Visit live site",
+};
+
 export const caseStudies = [
   {
     name: "Dar Attar",
     url: "https://darattar.com/",
     image: darAttarImage.url,
-    services: ["Shopify", "E-commerce"],
     summary: "A fragrance storefront with discovery sets, scent collections and a streamlined path from product discovery to purchase.",
+    conversionFocus: [
+      { title: "Product discovery", text: "Discovery sets and scent collections help shoppers explore the range." },
+      { title: "Path to purchase", text: "A storefront centred on moving from fragrance discovery to purchase." },
+    ],
   },
   {
     name: "HeoMed",
     url: "https://heomed.com/",
     image: heoMedImage.url,
-    services: ["WordPress", "Healthcare"],
     summary: "A bilingual medical-supplies website presenting certified equipment, product catalogues and technical support for healthcare providers.",
+    conversionFocus: [
+      { title: "Buyer confidence", text: "Certified equipment and technical support presented alongside the catalogue." },
+      { title: "Product discovery", text: "A bilingual catalogue for healthcare providers exploring medical supplies." },
+    ],
   },
 ];
 
