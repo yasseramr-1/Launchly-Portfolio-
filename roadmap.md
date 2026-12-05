@@ -1,5 +1,9 @@
 # Launch readiness
 
+## Header logo
+- [x] Create two logo concepts and insert the selected logo in the header with a matching favicon.
+- [x] Verify the header logo on desktop and mobile.
+
 ## Selected projects update
 - [x] Reduce Selected projects spacing, screenshot size, and text length.
 - [x] Add HeoMed's confirmed actual 3× sales highlight and verify it on desktop and mobile.

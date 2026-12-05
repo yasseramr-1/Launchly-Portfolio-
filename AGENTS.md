@@ -32,3 +32,4 @@ use the editor.
 ## Launchly site
 - Landing page content (services, stats, case studies, testimonials, FAQ) lives in src/components/launchly/data.ts; edit copy there, not in the route. Why: keeps the page markup reusable and copy in one place.
 - Scroll reveals use the `.reveal` CSS class (animation-timeline: view()) instead of JS observers. Why: SSR-safe, content stays visible where unsupported.
+- The header logo uses a generated transparent asset via the shared Logo component; derive its favicon from the same symbol. Why: keeps the header and browser-tab identity consistent without changing the footer's contrast.

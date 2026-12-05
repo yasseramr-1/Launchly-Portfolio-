@@ -30,7 +30,7 @@ function Index() {
     <div className="min-h-screen overflow-x-clip bg-background font-body text-foreground">
       <header className="sticky top-3 z-50 px-3 pt-3 sm:px-8">
         <nav className="mx-auto flex max-w-7xl items-center justify-between rounded-full bg-nav/95 py-2.5 pr-2.5 pl-5 text-nav-foreground backdrop-blur sm:pl-7">
-          <a href="#top" aria-label="Launchly home"><Logo /></a>
+          <a href="#top" aria-label="Launchly home"><Logo header /></a>
           <div className="flex items-center gap-1 text-sm sm:gap-2">
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} className="hidden rounded-full px-4 py-2 transition hover:bg-nav-foreground/10 md:inline">{l.label}</a>
