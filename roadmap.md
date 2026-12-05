@@ -1,6 +1,7 @@
 # Launch readiness
 
 ## Header logo
+- [x] Replace the standalone brand banner with the supplied rising-path logo in the header and favicon; verify both.
 - [x] Create two logo concepts and insert the selected logo in the header with a matching favicon.
 - [x] Verify the header logo on desktop and mobile.
 

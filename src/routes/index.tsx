@@ -3,7 +3,6 @@ import { ArrowUpRight, ShoppingBag, Megaphone, Plus, Mail } from "lucide-react";
 import { Logo } from "@/components/launchly/Logo";
 import { ServiceSwitcher } from "@/components/launchly/ServiceSwitcher";
 import { ClientLogos } from "@/components/launchly/ClientLogos";
-import { BrandBanner } from "@/components/launchly/BrandBanner";
 import { SectionHeading } from "@/components/launchly/Section";
 import {
   CONTACT_EMAIL, navLinks, capabilities, caseStudies, workSection, steps, faqs,
@@ -64,8 +63,6 @@ function Index() {
             <p className="max-w-sm sm:justify-self-end sm:text-right">Most agencies build the store or run the ads. We do both, so every click lands on a page designed to convert it.</p>
           </div>
         </section>
-
-        <BrandBanner />
 
         {/* Bento */}
         <section className="grid gap-5 md:grid-cols-6">

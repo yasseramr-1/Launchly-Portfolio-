@@ -66,6 +66,7 @@
   --font-body: "Inter", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
   --color-success: var(--success);
+  --color-brand-teal: var(--brand-teal);
   --color-nav: var(--nav);
   --color-nav-foreground: var(--nav-foreground);
   --color-tile-lime: var(--tile-lime);
@@ -93,6 +94,7 @@
   --tile-violet: oklch(0.82 0.09 295);
   --tile-peach: oklch(0.86 0.08 45);
   --success: oklch(0.7 0.17 150);
+  --brand-teal: oklch(0.701 0.122 181.5);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
