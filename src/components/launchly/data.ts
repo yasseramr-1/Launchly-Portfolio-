@@ -77,3 +77,15 @@ export const faqs = [
   { q: "Which ad platforms do you manage?", a: "Mainly Meta (Facebook and Instagram), TikTok and Google. We recommend channels based on your product and audience." },
   { q: "How do we get started?", a: "Book a free strategy call. We'll look at your store and ad accounts and suggest the highest-impact first steps." },
 ];
+
+// Client logos strip. `real: false` entries are placeholder brands — replace with real clients.
+export const clientLogos = [
+  { name: "Dar Attar", real: true },
+  { name: "HeoMed", real: true },
+  { name: "Nordvik", real: false, style: "font-serif tracking-[0.3em] uppercase" },
+  { name: "lumora", real: false, style: "font-display font-bold lowercase tracking-tight" },
+  { name: "PEAK&CO", real: false, style: "font-mono font-semibold tracking-widest" },
+  { name: "Saffra", real: false, style: "font-serif italic font-semibold" },
+  { name: "Velto", real: false, style: "font-display font-semibold uppercase tracking-wide" },
+  { name: "oasis home", real: false, style: "font-sans font-light tracking-[0.2em] lowercase" },
+];

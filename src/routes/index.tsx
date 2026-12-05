@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, ShoppingBag, Megaphone, Plus, Mail } from "lucide-react";
 import { Logo } from "@/components/launchly/Logo";
 import { ServiceSwitcher } from "@/components/launchly/ServiceSwitcher";
+import { ClientLogos } from "@/components/launchly/ClientLogos";
 import { SectionHeading } from "@/components/launchly/Section";
 import {
   CONTACT_EMAIL, navLinks, capabilities, caseStudies, steps, faqs,
@@ -100,6 +101,8 @@ function Index() {
             ))}
           </div>
         </section>
+
+        <ClientLogos />
 
         {/* Services */}
         <section id="services" className="scroll-mt-28 py-24">
