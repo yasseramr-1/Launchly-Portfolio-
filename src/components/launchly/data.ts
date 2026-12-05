@@ -3,6 +3,10 @@ import heoMedImage from "@/assets/heomed-home.png.asset.json";
 
 export const CONTACT_EMAIL = "hello@launchly.co";
 
+export const brandBanner = {
+  tagline: "Better traffic. Stronger stores. Faster growth.",
+};
+
 export const navLinks = [
   { href: "#services", label: "Services" },
   { href: "#work", label: "Work" },
