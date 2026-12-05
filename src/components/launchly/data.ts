@@ -49,7 +49,8 @@ export const capabilities = [
 
 export const workSection = {
   intro: "Selected storefronts and websites, with a closer look at the customer journey.",
-  focusLabel: "Conversion focus",
+  beforeLabel: "Before",
+  afterLabel: "After",
   linkLabel: "Visit live site",
 };
 
@@ -59,6 +60,8 @@ export const caseStudies = [
     url: "https://darattar.com/",
     image: darAttarImage.url,
     summary: "A fragrance storefront with discovery sets, scent collections and a streamlined path from product discovery to purchase.",
+    focusLabel: "Conversion rate",
+    conversionResult: { before: 1.7, after: 4 },
     conversionFocus: [
       { title: "Product discovery", text: "Discovery sets and scent collections help shoppers explore the range." },
       { title: "Path to purchase", text: "A storefront centred on moving from fragrance discovery to purchase." },
@@ -68,10 +71,12 @@ export const caseStudies = [
     name: "HeoMed",
     url: "https://heomed.com/",
     image: heoMedImage.url,
-    summary: "A bilingual medical-supplies website presenting certified equipment, product catalogues and technical support for healthcare providers.",
+    summary: "Media buying for a medical-supplies brand, alongside a bilingual website for healthcare providers.",
+    focusLabel: "Media buying",
+    conversionResult: null,
     conversionFocus: [
-      { title: "Buyer confidence", text: "Certified equipment and technical support presented alongside the catalogue." },
-      { title: "Product discovery", text: "A bilingual catalogue for healthcare providers exploring medical supplies." },
+      { title: "Paid media", text: "Media buying focused on the brand's medical-supplies offering." },
+      { title: "Destination", text: "A bilingual website presenting certified equipment and technical support." },
     ],
   },
 ];

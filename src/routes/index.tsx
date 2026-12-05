@@ -128,7 +128,20 @@ function Index() {
                   <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
                   <div className="mt-6 border-t border-border pt-4">
-                    <p className="text-xs font-semibold uppercase text-muted-foreground">{workSection.focusLabel}</p>
+                    <p className="text-xs font-semibold uppercase text-muted-foreground">{c.focusLabel}</p>
+                    {c.conversionResult ? (
+                      <dl className="mt-4 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+                        <div>
+                          <dt className="text-xs text-muted-foreground">{workSection.beforeLabel}</dt>
+                          <dd className="mt-1 font-display text-4xl font-semibold text-muted-foreground">{c.conversionResult.before}%</dd>
+                        </div>
+                        <span aria-hidden className="text-xl text-muted-foreground">→</span>
+                        <div>
+                          <dt className="text-xs text-muted-foreground">{workSection.afterLabel}</dt>
+                          <dd className="mt-1 font-display text-4xl font-bold">{c.conversionResult.after}%</dd>
+                        </div>
+                      </dl>
+                    ) : (
                     <dl className="mt-3 grid gap-4 sm:grid-cols-2">
                       {c.conversionFocus.map((focus) => (
                         <div key={focus.title}>
@@ -137,6 +150,7 @@ function Index() {
                         </div>
                       ))}
                     </dl>
+                    )}
                   </div>
                   <a href={c.url} target="_blank" rel="noreferrer" aria-label={`Visit the ${c.name} website (opens in a new tab)`} className="mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold underline decoration-border underline-offset-4 transition hover:decoration-foreground">
                     {workSection.linkLabel} <ArrowUpRight className="h-4 w-4" />

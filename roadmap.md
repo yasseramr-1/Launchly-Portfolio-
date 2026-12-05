@@ -3,7 +3,7 @@
 ## Selected projects update
 - [x] Remove service tags and soften project presentation while preserving live links.
 - [x] Add conversion-focus details based on the existing project descriptions.
-- [ ] Add verified before-and-after results once the client supplies them.
+- [x] Show Dar Attar's supplied 1.7% → 4% conversion rate and highlight media buying for HeoMed.
 
 - [ ] Replace sample projects with Dar Attar and HeoMed, including live links and real screenshots.
 - [ ] Remove fictional logos, sample figures, placeholder testimonials, and demo labels.
